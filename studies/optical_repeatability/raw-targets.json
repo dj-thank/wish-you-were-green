@@ -1,0 +1,158 @@
+{
+  "XSHOO.2025-09-17T05:59:30.866.fits": {
+    "fields": {
+      "DEC": -5.69581,
+      "ESO OBS ID": 4565779,
+      "ESO TEL TARG ALPHA": 15007.75,
+      "ESO TEL TARG DELTA": -54141.55,
+      "MJD-OBS": 60935.249662804,
+      "OBJECT": "WDJ034301.05-011401.58",
+      "RA": 27.532476
+    },
+    "fields_sha256": "7b2a5c4ac4cd4159511f59d2693425ecfc597a10608c0875f5e1f83c49b7d636",
+    "url": "https://archive.eso.org/hdr?DpId=XSHOO.2025-09-17T05:59:30.866"
+  },
+  "XSHOO.2025-09-17T05:59:36.057.fits": {
+    "fields": {
+      "DEC": -5.69581,
+      "ESO OBS ID": 4565779,
+      "ESO TEL TARG ALPHA": 15007.75,
+      "ESO TEL TARG DELTA": -54141.55,
+      "MJD-OBS": 60935.249722878,
+      "OBJECT": "WDJ034301.05-011401.58",
+      "RA": 27.532476
+    },
+    "fields_sha256": "15d180a78418d28699c7bc25d5cc9b87168a95e9120a26fa97e1df658d3228fd",
+    "url": "https://archive.eso.org/hdr?DpId=XSHOO.2025-09-17T05:59:36.057"
+  },
+  "XSHOO.2025-09-17T06:30:21.999.fits": {
+    "fields": {
+      "DEC": -5.69463,
+      "ESO OBS ID": 4565779,
+      "ESO TEL TARG ALPHA": 15007.75,
+      "ESO TEL TARG DELTA": -54141.55,
+      "MJD-OBS": 60935.271087947,
+      "OBJECT": "WDJ034301.05-011401.58",
+      "RA": 27.53321
+    },
+    "fields_sha256": "41b1e02059877d8dca2fced60ed81238d5c69e4c045b9bef8ac3cc2ace887af6",
+    "url": "https://archive.eso.org/hdr?DpId=XSHOO.2025-09-17T06:30:21.999"
+  },
+  "XSHOO.2025-09-17T06:30:27.249.fits": {
+    "fields": {
+      "DEC": -5.69463,
+      "ESO OBS ID": 4565779,
+      "ESO TEL TARG ALPHA": 15007.75,
+      "ESO TEL TARG DELTA": -54141.55,
+      "MJD-OBS": 60935.271148713,
+      "OBJECT": "WDJ034301.05-011401.58",
+      "RA": 27.53321
+    },
+    "fields_sha256": "cf540a186153cdb232a5c13be4bc6345d0ff85e6c2b9aa6c4d7ec103fde38eb3",
+    "url": "https://archive.eso.org/hdr?DpId=XSHOO.2025-09-17T06:30:27.249"
+  },
+  "XSHOO.2025-09-17T07:21:06.019.fits": {
+    "fields": {
+      "DEC": -1.23501,
+      "ESO OBS ID": 4565779,
+      "ESO TEL TARG ALPHA": 34301.05,
+      "ESO TEL TARG DELTA": -11401.58,
+      "MJD-OBS": 60935.306319658,
+      "OBJECT": "WDJ034301.05-011401.58",
+      "RA": 55.754573
+    },
+    "fields_sha256": "24b119ab693c0d04e709dedeec2b89833377ffba2d45f163909b1dcc3fce2fd9",
+    "url": "https://archive.eso.org/hdr?DpId=XSHOO.2025-09-17T07:21:06.019"
+  },
+  "XSHOO.2025-09-17T07:21:11.249.fits": {
+    "fields": {
+      "DEC": -1.23501,
+      "ESO OBS ID": 4565779,
+      "ESO TEL TARG ALPHA": 34301.05,
+      "ESO TEL TARG DELTA": -11401.58,
+      "MJD-OBS": 60935.306380196,
+      "OBJECT": "WDJ034301.05-011401.58",
+      "RA": 55.754573
+    },
+    "fields_sha256": "06bf96a861a1088a6eb87b1d80b50394dbee6725e74fabf5e91a720b44cb7421",
+    "url": "https://archive.eso.org/hdr?DpId=XSHOO.2025-09-17T07:21:11.249"
+  },
+  "XSHOO.2025-09-17T07:51:57.540.fits": {
+    "fields": {
+      "DEC": -1.23393,
+      "ESO OBS ID": 4565779,
+      "ESO TEL TARG ALPHA": 34301.05,
+      "ESO TEL TARG DELTA": -11401.58,
+      "MJD-OBS": 60935.327749311,
+      "OBJECT": "WDJ034301.05-011401.58",
+      "RA": 55.755447
+    },
+    "fields_sha256": "a7bbc668118783d10130f58b640eb702f8426216f92d3058eba76ecd93e98ff8",
+    "url": "https://archive.eso.org/hdr?DpId=XSHOO.2025-09-17T07:51:57.540"
+  },
+  "XSHOO.2025-09-17T07:52:02.811.fits": {
+    "fields": {
+      "DEC": -1.23393,
+      "ESO OBS ID": 4565779,
+      "ESO TEL TARG ALPHA": 34301.05,
+      "ESO TEL TARG DELTA": -11401.58,
+      "MJD-OBS": 60935.327810311,
+      "OBJECT": "WDJ034301.05-011401.58",
+      "RA": 55.755447
+    },
+    "fields_sha256": "0f5a839f3dd1421e545eebdd3c75484fb629ace365ff4f2838f73828e4ef1be2",
+    "url": "https://archive.eso.org/hdr?DpId=XSHOO.2025-09-17T07:52:02.811"
+  },
+  "XSHOO.2025-09-17T08:23:11.944.fits": {
+    "fields": {
+      "DEC": -1.23501,
+      "ESO OBS ID": 4565779,
+      "ESO TEL TARG ALPHA": 34301.05,
+      "ESO TEL TARG DELTA": -11401.58,
+      "MJD-OBS": 60935.349443801,
+      "OBJECT": "WDJ034301.05-011401.58",
+      "RA": 55.754573
+    },
+    "fields_sha256": "8a6d4dd95857d5e3182258914dd96a0662ef54d837e2da7e2877ed0147919501",
+    "url": "https://archive.eso.org/hdr?DpId=XSHOO.2025-09-17T08:23:11.944"
+  },
+  "XSHOO.2025-09-17T08:23:17.205.fits": {
+    "fields": {
+      "DEC": -1.23501,
+      "ESO OBS ID": 4565779,
+      "ESO TEL TARG ALPHA": 34301.05,
+      "ESO TEL TARG DELTA": -11401.58,
+      "MJD-OBS": 60935.349504686,
+      "OBJECT": "WDJ034301.05-011401.58",
+      "RA": 55.754573
+    },
+    "fields_sha256": "1168477971481d0620dfe30aeca703719cc46b2b49e7b43fceace8f3f57c1e88",
+    "url": "https://archive.eso.org/hdr?DpId=XSHOO.2025-09-17T08:23:17.205"
+  },
+  "XSHOO.2025-09-17T08:54:05.166.fits": {
+    "fields": {
+      "DEC": -1.23393,
+      "ESO OBS ID": 4565779,
+      "ESO TEL TARG ALPHA": 34301.05,
+      "ESO TEL TARG DELTA": -11401.58,
+      "MJD-OBS": 60935.370893131,
+      "OBJECT": "WDJ034301.05-011401.58",
+      "RA": 55.755447
+    },
+    "fields_sha256": "dfc24dbd66aa9c7ef8fe3dfaf6b979b224f100e025adce3e2de7b66e39a06888",
+    "url": "https://archive.eso.org/hdr?DpId=XSHOO.2025-09-17T08:54:05.166"
+  },
+  "XSHOO.2025-09-17T08:54:10.417.fits": {
+    "fields": {
+      "DEC": -1.23393,
+      "ESO OBS ID": 4565779,
+      "ESO TEL TARG ALPHA": 34301.05,
+      "ESO TEL TARG DELTA": -11401.58,
+      "MJD-OBS": 60935.370953901,
+      "OBJECT": "WDJ034301.05-011401.58",
+      "RA": 55.755447
+    },
+    "fields_sha256": "4cc74416c97de270ed12d63f3bea5f99376c27effe709153eeb516fdcc9ce34f",
+    "url": "https://archive.eso.org/hdr?DpId=XSHOO.2025-09-17T08:54:10.417"
+  }
+}

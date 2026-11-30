@@ -37,6 +37,12 @@ jobs:
       - name: Install the recorded scientific environment
         run: python -m pip install --disable-pip-version-check -r requirements-core.txt
 
+      - name: Test spectral coverage and original exposure identities
+        run: python -m unittest discover -s studies/optical_repeatability -p 'test_*.py' -v
+
+      - name: Remeasure the nine optical pairs from hash-pinned public observations
+        run: python studies/optical_repeatability/measure.py "$RUNNER_TEMP/optical-spectra" --fetch --check
+
       # Run outside the checkout so an accidental current-directory dependency
       # does not pass CI. The verifier itself forbids socket/DNS data access.
       - name: Verify committed spectra, colours, and covariance offline

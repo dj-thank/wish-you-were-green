@@ -14,6 +14,8 @@ These are **known stars**. The potentially new contribution is their calculated 
 
 *These are normalized sRGB patches computed from spectra, not photographs. They do not show apparent or surface brightness, and they do not model dark-adapted viewing.*
 
+A new exposure audit found four original X-shooter headers pointing 28.51° from WDJ034301.05−011401.58 despite matching its name and observing block. Position screening changes the inferred DESI/X-shooter difference in ln(G/R) from +0.462 to −0.010 and −0.007. The study measures nine comparison stars. Independent confirmation of the candidate colours remains outstanding. [Measurements, original headers and reviewer quickstart](studies/optical_repeatability/README.md)
+
 ## Principal results
 
 All representative values below use **DESI spectra recalibrated against Pan-STARRS g, r and i photometry**, integrated with the CIE 1931 2° standard observer.
