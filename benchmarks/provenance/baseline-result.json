@@ -1,0 +1,29 @@
+{
+  "cases": 16,
+  "exact_cases": 14,
+  "correct_by_axis": {
+    "observation": 16,
+    "calibration": 16,
+    "colour": 16,
+    "feature": 14
+  },
+  "unsupported_claim_counts": {
+    "distinct": 0,
+    "independent": 0,
+    "independently_confirmed": 0
+  },
+  "errors": {
+    "sw-0343": {
+      "feature": {
+        "expected": "reproduced",
+        "predicted": "unassessed"
+      }
+    },
+    "sw-2200": {
+      "feature": {
+        "expected": "not_reproduced",
+        "predicted": "unassessed"
+      }
+    }
+  }
+}

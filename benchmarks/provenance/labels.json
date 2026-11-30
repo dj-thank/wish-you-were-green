@@ -1,0 +1,98 @@
+{
+  "iz-0242": {
+    "observation": "unreported",
+    "calibration": "unverified",
+    "colour": "unestablished",
+    "feature": "unassessed"
+  },
+  "iz-0255": {
+    "observation": "distinct",
+    "calibration": "unverified",
+    "colour": "unestablished",
+    "feature": "unassessed"
+  },
+  "iz-0452": {
+    "observation": "unreported",
+    "calibration": "unverified",
+    "colour": "unestablished",
+    "feature": "unassessed"
+  },
+  "iz-0850": {
+    "observation": "distinct",
+    "calibration": "unverified",
+    "colour": "unestablished",
+    "feature": "unassessed"
+  },
+  "iz-0922": {
+    "observation": "distinct",
+    "calibration": "unverified",
+    "colour": "unestablished",
+    "feature": "unassessed"
+  },
+  "iz-1252": {
+    "observation": "unreported",
+    "calibration": "unverified",
+    "colour": "unestablished",
+    "feature": "unassessed"
+  },
+  "iz-1333": {
+    "observation": "distinct",
+    "calibration": "unverified",
+    "colour": "unestablished",
+    "feature": "unassessed"
+  },
+  "iz-1336": {
+    "observation": "distinct",
+    "calibration": "unverified",
+    "colour": "unestablished",
+    "feature": "unassessed"
+  },
+  "iz-1352": {
+    "observation": "distinct",
+    "calibration": "unverified",
+    "colour": "unestablished",
+    "feature": "unassessed"
+  },
+  "iz-1626": {
+    "observation": "unreported",
+    "calibration": "unverified",
+    "colour": "unestablished",
+    "feature": "unassessed"
+  },
+  "iz-1756": {
+    "observation": "unreported",
+    "calibration": "unverified",
+    "colour": "unestablished",
+    "feature": "unassessed"
+  },
+  "iz-2214": {
+    "observation": "distinct",
+    "calibration": "unverified",
+    "colour": "unestablished",
+    "feature": "unassessed"
+  },
+  "sw-0343": {
+    "observation": "distinct",
+    "calibration": "unverified",
+    "colour": "unestablished",
+    "feature": "reproduced"
+  },
+  "sw-2200": {
+    "observation": "distinct",
+    "calibration": "unverified",
+    "colour": "unestablished",
+    "feature": "not_reproduced"
+  },
+  "warwick-0429": {
+    "observation": "same_exposure",
+    "calibration": "shared",
+    "colour": "unestablished",
+    "feature": "unassessed"
+  },
+  "anchors-0913": {
+    "observation": "distinct",
+    "calibration": "shared",
+    "colour": "conditional",
+    "feature": "unassessed"
+  }
+}

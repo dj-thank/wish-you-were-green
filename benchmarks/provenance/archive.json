@@ -1,0 +1,257 @@
+{
+  "J0913+4434": {
+    "products": [
+      {
+        "cal_system": "panstarrs",
+        "duv": "0.0204469311121",
+        "kind": "Gaia_XP",
+        "raw_sha256": "752b3f17100b21ba9bc2cede245b986b2ed4fc45ecaed479481664ba9fd397be",
+        "source_id": "818833831355548928",
+        "source_url": "https://www.montrealwhitedwarfdatabase.org/WDs/Gaia%20DR2%20818833831355548928/spect.Gaia%20DR2%20818833831355548928.XP.txt"
+      },
+      {
+        "cal_system": "panstarrs",
+        "duv": "0.0190098023066",
+        "kind": "DESI",
+        "raw_sha256": "ad1fece9a566d7156fbc3e285002654ea8d4c6a297944fe3ce143542fb2fecd1",
+        "source_id": "818833831355548928",
+        "source_url": "https://www.montrealwhitedwarfdatabase.org/WDs/Gaia%20DR2%20818833831355548928/spect.Gaia%20DR2%20818833831355548928.DESI_2021-11-01_124231.txt"
+      }
+    ]
+  },
+  "WDJ024258.64+042653.15": {
+    "desi": {
+      "EXPOSURE": "103680",
+      "FIBER": "2322",
+      "NIGHT": "20211010",
+      "TARGETID": "39627894082769748"
+    },
+    "warwick_exposure_count": 2
+  },
+  "WDJ025527.70+023714.08": {
+    "desi": {
+      "EXPOSURE": "103141",
+      "FIBER": "3562",
+      "NIGHT": "20211005",
+      "TARGETID": "39627845860855205"
+    },
+    "eso_raw_file_count": 16,
+    "warwick_exposure_count": 2,
+    "xshooter": {
+      "date_obs": "2025-09-16T06:15:54.540",
+      "dec": "2.61913",
+      "dp_id": "XSHOO.2025-09-16T06:15:54.540",
+      "exposure": "700.0",
+      "ob_id": "4565755",
+      "prog_id": "115.28GM.002",
+      "ra": "43.86543611"
+    }
+  },
+  "WDJ034301.05-011401.58": {
+    "desi": {
+      "EXPOSURE": "108762",
+      "FIBER": "429",
+      "NIGHT": "20211114",
+      "TARGETID": "39627755465212040"
+    },
+    "eso_raw_file_count": 30,
+    "warwick_exposure_count": 1,
+    "xshooter": {
+      "date_obs": "2025-09-17T05:59:30.866",
+      "dec": "-5.69581",
+      "dp_id": "XSHOO.2025-09-17T05:59:30.866",
+      "exposure": "1800.0",
+      "ob_id": "4565779",
+      "prog_id": "115.28GM.002",
+      "ra": "27.53247611"
+    }
+  },
+  "WDJ042944.71-035422.00": {
+    "desi": {
+      "EXPOSURE": "122747",
+      "FIBER": "821",
+      "NIGHT": "20220218",
+      "TARGETID": "39627689253931287"
+    },
+    "desi_frame": {
+      "camera": "b1",
+      "tile": 24612
+    },
+    "original_desi": {
+      "EXPOSURE": "122747",
+      "FIBER": "821",
+      "NIGHT": "20220218",
+      "TARGETID": "39627689253931287"
+    },
+    "warwick_exposure_count": 1
+  },
+  "WDJ045235.51-021446.07": {
+    "desi": {
+      "EXPOSURE": "102507",
+      "FIBER": "3541",
+      "NIGHT": "20210930",
+      "TARGETID": "39627731595431869"
+    },
+    "warwick_exposure_count": 2
+  },
+  "WDJ085035.17+320804.29": {
+    "desi": {
+      "EXPOSURE": "75107",
+      "FIBER": "4495",
+      "NIGHT": "20210208",
+      "TARGETID": "39628526680280081"
+    },
+    "eso_raw_file_count": 24,
+    "warwick_exposure_count": 8,
+    "xshooter": {
+      "date_obs": "2025-04-23T00:12:07.225",
+      "dec": "32.13409",
+      "dp_id": "XSHOO.2025-04-23T00:12:07.226",
+      "exposure": "700.0",
+      "ob_id": "4264276",
+      "prog_id": "115.28GM.001",
+      "ra": "132.64679888"
+    }
+  },
+  "WDJ092256.07+010310.15": {
+    "desi": {
+      "EXPOSURE": "107261",
+      "FIBER": "56",
+      "NIGHT": "20211103",
+      "TARGETID": "39627811245265038"
+    },
+    "eso_raw_file_count": 8,
+    "warwick_exposure_count": 2,
+    "xshooter": {
+      "date_obs": "2025-04-24T01:05:36.036",
+      "dec": "1.05068",
+      "dp_id": "XSHOO.2025-04-24T01:05:36.037",
+      "exposure": "400.0",
+      "ob_id": "4145091",
+      "prog_id": "115.28GM.001",
+      "ra": "140.73452194"
+    }
+  },
+  "WDJ125250.17+735216.84": {
+    "desi": {
+      "EXPOSURE": "86017",
+      "FIBER": "683",
+      "NIGHT": "20210422",
+      "TARGETID": "39633518153698190"
+    },
+    "warwick_exposure_count": 2
+  },
+  "WDJ133305.34+325400.11": {
+    "desi": {
+      "EXPOSURE": "80960",
+      "FIBER": "2139",
+      "NIGHT": "20210318",
+      "TARGETID": "39632941025854307"
+    },
+    "eso_raw_file_count": 32,
+    "warwick_exposure_count": 4,
+    "xshooter": {
+      "date_obs": "2025-04-23T03:15:19.784",
+      "dec": "32.89927",
+      "dp_id": "XSHOO.2025-04-23T03:15:19.784",
+      "exposure": "1800.0",
+      "ob_id": "4264309",
+      "prog_id": "115.28GM.001",
+      "ra": "203.27207194"
+    }
+  },
+  "WDJ133658.08-033733.08": {
+    "desi": {
+      "EXPOSURE": "90397",
+      "FIBER": "1014",
+      "NIGHT": "20210530",
+      "TARGETID": "39627697575433449"
+    },
+    "eso_raw_file_count": 32,
+    "warwick_exposure_count": 6,
+    "xshooter": {
+      "date_obs": "2025-04-23T04:24:36.349",
+      "dec": "-3.62546",
+      "dp_id": "XSHOO.2025-04-23T04:24:36.350",
+      "exposure": "1800.0",
+      "ob_id": "4264312",
+      "prog_id": "115.28GM.001",
+      "ra": "204.24131111"
+    }
+  },
+  "WDJ135217.76+032323.92": {
+    "desi": {
+      "EXPOSURE": "126069",
+      "FIBER": "2591",
+      "NIGHT": "20220313",
+      "TARGETID": "39627872763118435"
+    },
+    "eso_raw_file_count": 32,
+    "warwick_exposure_count": 3,
+    "xshooter": {
+      "date_obs": "2025-04-23T05:32:57.781",
+      "dec": "3.38954",
+      "dp_id": "XSHOO.2025-04-23T05:32:57.781",
+      "exposure": "1800.0",
+      "ob_id": "4264321",
+      "prog_id": "115.28GM.001",
+      "ra": "208.07473194"
+    }
+  },
+  "WDJ162646.91+313628.00": {
+    "desi": {
+      "EXPOSURE": "81100",
+      "FIBER": "788",
+      "NIGHT": "20210319",
+      "TARGETID": "39628512885216139"
+    },
+    "warwick_exposure_count": 8
+  },
+  "WDJ175646.49+381616.30": {
+    "desi": {
+      "EXPOSURE": "93386",
+      "FIBER": "224",
+      "NIGHT": "20210611",
+      "TARGETID": "39633045187204430"
+    },
+    "warwick_exposure_count": 2
+  },
+  "WDJ220022.42-061430.97": {
+    "desi": {
+      "EXPOSURE": "105497",
+      "FIBER": "4284",
+      "NIGHT": "20211021",
+      "TARGETID": "39627639459152228"
+    },
+    "eso_raw_file_count": 10,
+    "warwick_exposure_count": 2,
+    "xshooter": {
+      "date_obs": "2025-09-17T02:31:20.489",
+      "dec": "-6.24295",
+      "dp_id": "XSHOO.2025-09-17T02:31:20.490",
+      "exposure": "1800.0",
+      "ob_id": "4565605",
+      "prog_id": "115.28GM.002",
+      "ra": "330.09382611"
+    }
+  },
+  "WDJ221414.67+092325.32": {
+    "desi": {
+      "EXPOSURE": "106205",
+      "FIBER": "3786",
+      "NIGHT": "20211026",
+      "TARGETID": "39628018926226220"
+    },
+    "eso_raw_file_count": 20,
+    "warwick_exposure_count": 1,
+    "xshooter": {
+      "date_obs": "2025-09-17T03:45:22.504",
+      "dec": "9.38996",
+      "dp_id": "XSHOO.2025-09-17T03:45:22.505",
+      "exposure": "1800.0",
+      "ob_id": "4565614",
+      "prog_id": "115.28GM.002",
+      "ra": "333.562045"
+    }
+  }
+}

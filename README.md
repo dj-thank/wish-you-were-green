@@ -8,11 +8,17 @@ These are **known stars**. The potentially new contribution is their calculated 
 
 **Project initiator and maintainer:** Shota Moriwaki  
 **Analysis date:** 18 October 2026 · **Version:** 0.1.0  
-**Repository:** [dj-thank/pale-yellow-green-white-dwarf-candidate](https://github.com/dj-thank/pale-yellow-green-white-dwarf-candidate)
+**Repository:** [dj-thank/wish-you-were-green](https://github.com/dj-thank/wish-you-were-green)
 
 ![Computed colour patches for the four principal candidates](figures/candidate_colours.png)
 
 *These are normalized sRGB patches computed from spectra, not photographs. They do not show apparent or surface brightness, and they do not model dark-adapted viewing.*
+
+## Review the evidence for independent spectroscopy
+
+[Run the 16-case provenance benchmark](benchmarks/provenance/README.md) with Python alone. Nine published DESI/X-shooter comparisons have matching archive records. The metadata-only rule matched 14/16 cases and left both published Na-feature outcomes unanswered. The 54 SDSS numerical controls exercise the colour pipeline separately.
+
+J0429−0354 (Gaia DR3 3204436719718449280) is a known star with a proposed colour. Warwick and DESI expose the same acquisition at exposure 122747. Its independent colour confirmation, new X-shooter colour measurements and Kimi performance remain unmeasured. The original 9,902 records include overlap.
 
 ## Principal results
 
@@ -64,8 +70,8 @@ MWDD contains 8,502 numerically distinct spectra among its 8,505 records, and th
 Use **Python 3.12**. From a terminal with Git and Python 3.12 installed:
 
 ```bash
-git clone https://github.com/dj-thank/pale-yellow-green-white-dwarf-candidate.git
-cd pale-yellow-green-white-dwarf-candidate
+git clone https://github.com/dj-thank/wish-you-were-green.git
+cd wish-you-were-green
 python3.12 -m venv .venv-colour
 .venv-colour/bin/python -m pip install -r requirements-core.txt
 .venv-colour/bin/python scripts/verify_reproduction.py --with-controls
@@ -116,7 +122,7 @@ Observations and their reductions belong to **DESI, ESA/Gaia/DPAC, SDSS and Pan-
 
 If you use the analysis, cite this repository at the version or commit used and cite the underlying papers and datasets relevant to your work. [CITATION.cff](CITATION.cff) provides machine-readable citation metadata. A plain citation is:
 
-> Moriwaki, Shota (2026). *Additional white dwarf colour candidates from public spectra*. Version 0.1.0. Public-data research note and reproducibility code. https://github.com/dj-thank/pale-yellow-green-white-dwarf-candidate
+> Moriwaki, Shota (2026). *Additional white dwarf colour candidates from public spectra*. Version 0.1.0. Public-data research note and reproducibility code. https://github.com/dj-thank/wish-you-were-green
 
 ## Licences and contributions
 
