@@ -43,6 +43,9 @@ jobs:
       - name: Remeasure the nine optical pairs from hash-pinned public observations
         run: python studies/optical_repeatability/measure.py "$RUNNER_TEMP/optical-spectra" --fetch --check
 
+      - name: Replay J0429 from SDSS DR20 and verify the epoch overlaps
+        run: python studies/optical_repeatability/boss_dr20.py "$RUNNER_TEMP/j0429-boss" --fetch --check
+
       # Run outside the checkout so an accidental current-directory dependency
       # does not pass CI. The verifier itself forbids socket/DNS data access.
       - name: Verify committed spectra, colours, and covariance offline

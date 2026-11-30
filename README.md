@@ -16,6 +16,8 @@ These are **known stars**. The potentially new contribution is their calculated 
 
 A new exposure audit found four original X-shooter headers pointing 28.51° from WDJ034301.05−011401.58 despite matching its name and observing block. Position screening changes the inferred DESI/X-shooter difference in ln(G/R) from +0.462 to −0.010 and −0.007. The study measures nine comparison stars. Independent confirmation of the candidate colours remains outstanding. [Measurements, original headers and reviewer quickstart](studies/optical_repeatability/README.md)
 
+**Independent optical follow-up of J0429−0354.** Five SDSS DR20 BOSS nights give linear G/R estimates from 0.879 to 1.101, including 0.879 on the daily primary. Its pixel-only 95% interval is 0.728–1.031. Four of the five nights carry a bad field-quality flag. These observations leave the intrinsic channel ordering unresolved. [Nightly measurements and replay](studies/optical_repeatability/J0429-DR20.md)
+
 ## Principal results
 
 All representative values below use **DESI spectra recalibrated against Pan-STARRS g, r and i photometry**, integrated with the CIE 1931 2° standard observer.

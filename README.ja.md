@@ -10,6 +10,8 @@
 
 X-shooter の元露光4件で、天体名と観測ブロックが一致していても望遠鏡が J0343−0114 から28.51度離れた位置を指していました。この4件を除くと、DESI との ln(G/R) の差は +0.462 から −0.010、−0.007 に変わります。比較9天体の実測値・全手順を公開しました。候補2天体の色は独立に確定していません。[原露光・結果・再現手順（英語）](studies/optical_repeatability/README.md)
 
+SDSS DR20 の BOSS 分光で J0429−0354 の独立観測5夜を確認しました。線形 G/R は 0.879–1.101。日別 primary の画素誤差だけによる95%区間は 0.728–1.031 で、残る4夜は視野の品質フラグが bad です。色の判定は保留です。[夜別の実測値と再現手順（英語）](studies/optical_repeatability/J0429-DR20.md)
+
 **企画・管理:** Shota Moriwaki  
 **解析日:** 2026年10月18日 · **版:** 0.1.0  
 **リポジトリ:** [dj-thank/pale-yellow-green-white-dwarf-candidate](https://github.com/dj-thank/pale-yellow-green-white-dwarf-candidate)
