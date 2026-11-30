@@ -42,3 +42,8 @@ jobs:
       - name: Verify committed spectra, colours, and covariance offline
         working-directory: ${{ runner.temp }}
         run: python "$GITHUB_WORKSPACE/scripts/verify_reproduction.py" --root "$GITHUB_WORKSPACE" --with-controls
+
+      - name: Check the offline provenance benchmark
+        run: |
+          python -m unittest discover -s benchmarks/provenance -p 'test_*.py' -v
+          python benchmarks/provenance/evaluate.py | diff - benchmarks/provenance/baseline-result.json

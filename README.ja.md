@@ -10,11 +10,17 @@
 
 **企画・管理:** Shota Moriwaki  
 **解析日:** 2026年10月18日 · **版:** 0.1.0  
-**リポジトリ:** [dj-thank/pale-yellow-green-white-dwarf-candidate](https://github.com/dj-thank/pale-yellow-green-white-dwarf-candidate)
+**リポジトリ:** [dj-thank/wish-you-were-green](https://github.com/dj-thank/wish-you-were-green)
 
 ![主要4候補のスペクトルから計算した色見本](figures/candidate_colours.png)
 
 *図はスペクトルから計算して明るさを規格化したsRGBの色見本であり、天体写真ではありません。星の見かけの明るさや表面輝度、暗順応した目での見え方を再現するものではありません。*
+
+## 独立した観測かどうかを検証する
+
+[英語の審査者向け手順と16例のベンチマーク](benchmarks/provenance/README.md)を追加しました。リポジトリのルートで `python3.12 benchmarks/provenance/evaluate.py` を実行すると、通信や API キーなしで採点できます。DESI と X-shooter の追観測9例を公開記録で照合しました。メタデータのみを使う規則は16例中14例で全項目が一致し、論文が報告した Na 様特徴の再現・非再現の2例は判定を保留しました。既存の SDSS 数値対照54件は別の検証です。
+
+既知天体 J0429−0354（Gaia DR3 3204436719718449280）の Warwick と DESI の記録は、同じ露光122747を指します。提案した色の独立確認、今回の X-shooter データからの色測定、Kimi の性能評価は未実施です。元の9,902件は重複を含むスペクトル記録数です。
 
 ## 主要な結果
 
@@ -66,8 +72,8 @@ MWDDの8,505記録のうち、数値的に異なるスペクトルは8,502本で
 **Python 3.12**を使います。GitとPython 3.12がある環境で、次を実行してください。
 
 ```bash
-git clone https://github.com/dj-thank/pale-yellow-green-white-dwarf-candidate.git
-cd pale-yellow-green-white-dwarf-candidate
+git clone https://github.com/dj-thank/wish-you-were-green.git
+cd wish-you-were-green
 python3.12 -m venv .venv-colour
 .venv-colour/bin/python -m pip install -r requirements-core.txt
 .venv-colour/bin/python scripts/verify_reproduction.py --with-controls
@@ -118,7 +124,7 @@ Windowsでは、仮想環境内のPythonのパスを `.venv-colour\Scripts\pytho
 
 本解析を利用する場合は、使用した版またはコミットを指定して本リポジトリを引用し、利用箇所に関係する原論文・原データも引用してください。[CITATION.cff](CITATION.cff) に機械可読の引用情報があります。通常の引用例は次のとおりです。
 
-> Moriwaki, Shota (2026). *Additional white dwarf colour candidates from public spectra*. Version 0.1.0. Public-data research note and reproducibility code. https://github.com/dj-thank/pale-yellow-green-white-dwarf-candidate
+> Moriwaki, Shota (2026). *Additional white dwarf colour candidates from public spectra*. Version 0.1.0. Public-data research note and reproducibility code. https://github.com/dj-thank/wish-you-were-green
 
 ## ライセンスと貢献
 

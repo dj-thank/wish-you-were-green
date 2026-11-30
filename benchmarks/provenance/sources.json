@@ -1,0 +1,28 @@
+{
+  "retrieved_utc": "2026-11-30",
+  "inputs": {
+    "eso.csv": {
+      "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT%20object%2Cdp_id%2Cob_id%2Cprog_id%2Cdate_obs%2Cexposure%2Cra%2Cdec%20FROM%20dbo.raw%20WHERE%20instrument%3D%27XSHOOTER%27%20AND%20dp_cat%3D%27SCIENCE%27%20AND%20dp_type%3D%27OBJECT%27%20AND%20dp_tech%3D%27ECHELLE%2CSLIT%2CNODDING%27%20AND%20prog_id%20IN%20(%27115.28GM.001%27%2C%27115.28GM.002%27)%20AND%20object%20IN%20(%27WDJ025527.70%2B023714.08%27%2C%27WDJ085035.17%2B320804.29%27%2C%27WDJ092256.07%2B010310.15%27%2C%27WDJ133305.34%2B325400.11%27%2C%27WDJ133658.08-033733.08%27%2C%27WDJ135217.76%2B032323.92%27%2C%27WDJ221414.67%2B092325.32%27%2C%27WDJ034301.05-011401.58%27%2C%27WDJ220022.42-061430.97%27)%20ORDER%20BY%20object%2Cdp_id",
+      "adql": "SELECT object,dp_id,ob_id,prog_id,date_obs,exposure,ra,dec FROM dbo.raw WHERE instrument='XSHOOTER' AND dp_cat='SCIENCE' AND dp_type='OBJECT' AND dp_tech='ECHELLE,SLIT,NODDING' AND prog_id IN ('115.28GM.001','115.28GM.002') AND object IN ('WDJ025527.70+023714.08','WDJ085035.17+320804.29','WDJ092256.07+010310.15','WDJ133305.34+325400.11','WDJ133658.08-033733.08','WDJ135217.76+032323.92','WDJ221414.67+092325.32','WDJ034301.05-011401.58','WDJ220022.42-061430.97') ORDER BY object,dp_id",
+      "sha256": "3323b3fec15cd687b29f9537eea3d4dcad1c1ba1e89004e5df9e983c29f39e58",
+      "credit": "ESO Science Archive Facility, dbo.raw. Selected metadata; no raw pixels redistributed."
+    },
+    "warwick.csv.gz": {
+      "url": "https://cygnus.astro.warwick.ac.uk/phsdaj/WhiteDwarfs/Tables/DESI_DR1_exposures_1.0.csv.gz",
+      "sha256": "ff17d529c98498568899ff37665f3c7962b25fedfa052fa2772d938a0a6e98ca",
+      "credit": "Swan et al. (2026), Warwick White Dwarf Repository, DESI DR1 exposure table v1.0."
+    },
+    "cframe-b1-00122747.fits.gz": {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20220218/00122747/cframe-b1-00122747.fits.gz",
+      "sha256": "ae26e453ce4f6b2ce403a532ed23fb2b10d3c4e0b04e8ee940aa766dae4e9ba7",
+      "credit": "DESI Collaboration, DR1 iron, camera b1. Selected primary-header and FIBERMAP identifiers; DESI data CC BY 4.0."
+    }
+  },
+  "references": {
+    "izquierdo": "https://arxiv.org/html/2607.14251v2#S1.T1",
+    "swan": "https://arxiv.org/html/2609.04314v1#S7.SS8.SSS7",
+    "eso_release": "https://www.eso.org/rm/api/v1/public/releaseDescriptions/70",
+    "warwick_target": "https://cygnus.astro.warwick.ac.uk/phsdaj/WhiteDwarfs/J0429/WDJ042944.71-035422.00/index.html",
+    "j0913": "../../results/candidates/validated_colours.csv"
+  }
+}

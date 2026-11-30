@@ -1,0 +1,112 @@
+[
+  {
+    "id": "iz-0242",
+    "target": "WDJ024258.64+042653.15",
+    "source": "izquierdo",
+    "spectral_class": "DBAZ",
+    "xshooter_log": null
+  },
+  {
+    "id": "iz-0255",
+    "target": "WDJ025527.70+023714.08",
+    "source": "izquierdo",
+    "spectral_class": "DAZ",
+    "xshooter_log": "16/09/2025"
+  },
+  {
+    "id": "iz-0452",
+    "target": "WDJ045235.51-021446.07",
+    "source": "izquierdo",
+    "spectral_class": "DZAB",
+    "xshooter_log": null
+  },
+  {
+    "id": "iz-0850",
+    "target": "WDJ085035.17+320804.29",
+    "source": "izquierdo",
+    "spectral_class": "DBAZ",
+    "xshooter_log": "22–23/04/2025"
+  },
+  {
+    "id": "iz-0922",
+    "target": "WDJ092256.07+010310.15",
+    "source": "izquierdo",
+    "spectral_class": "DAZ",
+    "xshooter_log": "23/04/2025"
+  },
+  {
+    "id": "iz-1252",
+    "target": "WDJ125250.17+735216.84",
+    "source": "izquierdo",
+    "spectral_class": "DAZ",
+    "xshooter_log": null
+  },
+  {
+    "id": "iz-1333",
+    "target": "WDJ133305.34+325400.11",
+    "source": "izquierdo",
+    "spectral_class": "DBAZ",
+    "xshooter_log": "22–23/04/2025"
+  },
+  {
+    "id": "iz-1336",
+    "target": "WDJ133658.08-033733.08",
+    "source": "izquierdo",
+    "spectral_class": "DAZ",
+    "xshooter_log": "22–23/04/2025"
+  },
+  {
+    "id": "iz-1352",
+    "target": "WDJ135217.76+032323.92",
+    "source": "izquierdo",
+    "spectral_class": "DZBA",
+    "xshooter_log": "22–23/04/2025"
+  },
+  {
+    "id": "iz-1626",
+    "target": "WDJ162646.91+313628.00",
+    "source": "izquierdo",
+    "spectral_class": "DBAZ",
+    "xshooter_log": null
+  },
+  {
+    "id": "iz-1756",
+    "target": "WDJ175646.49+381616.30",
+    "source": "izquierdo",
+    "spectral_class": "DAZ",
+    "xshooter_log": null
+  },
+  {
+    "id": "iz-2214",
+    "target": "WDJ221414.67+092325.32",
+    "source": "izquierdo",
+    "spectral_class": "DZ",
+    "xshooter_log": "17–18/09/2025"
+  },
+  {
+    "id": "sw-0343",
+    "target": "WDJ034301.05-011401.58",
+    "source": "swan",
+    "followup_note": "The later X-shooter spectrum also shows broad absorption near the sodium doublet."
+  },
+  {
+    "id": "sw-2200",
+    "target": "WDJ220022.42-061430.97",
+    "source": "swan",
+    "followup_note": "Broad absorption in consecutive DESI exposures is absent in the X-shooter follow-up."
+  },
+  {
+    "id": "warwick-0429",
+    "target": "WDJ042944.71-035422.00",
+    "gaia_dr3": "3204436719718449280",
+    "source": "warwick_target",
+    "comparison": "Warwick DESI DR1 single-exposure entry versus the original DESI cframe."
+  },
+  {
+    "id": "anchors-0913",
+    "target": "J0913+4434",
+    "gaia_dr3": "818833831355548928",
+    "source": "j0913",
+    "comparison": "Two project colour estimates for the same star using the Pan-STARRS gri option."
+  }
+]
