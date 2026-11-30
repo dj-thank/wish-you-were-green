@@ -1,0 +1,121 @@
+{
+  "valis": {
+    "file": "valis.json",
+    "sha256": "ff25003bb5dd447ccc5d49c06168a8ff2a64f16aac0208bf98784f2dc5b8394c",
+    "url": "https://api.sdss.org/valis/target/pipelines/75756484?release=DR20"
+  },
+  "products": [
+    {
+      "field": 103628,
+      "mjd": 60225,
+      "product": "specLite",
+      "file": "spec-103628-60225.fits",
+      "sha256": "a2be38e61088da8c766930fa548c3eb5d09d7f3fa6e3065d829e88c6f9ba1c78",
+      "url": "https://api.sdss.org/valis/file/specLite/download?release=DR20&kwargs=fieldid=103628,mjd=60225,run2d=v6_2_1,catalogid=63050395125672911"
+    },
+    {
+      "field": 103628,
+      "mjd": 60225,
+      "product": "specFull",
+      "file": "full-103628-60225.fits",
+      "sha256": "58edd04425c6dce95fe7fac42ba0b94459652a60dcec133dd3d6b847a4cdabd4",
+      "url": "https://api.sdss.org/valis/file/specFull/download?release=DR20&kwargs=fieldid=103628,mjd=60225,run2d=v6_2_1,catalogid=63050395125672911"
+    },
+    {
+      "field": 103628,
+      "mjd": 60226,
+      "product": "specLite",
+      "file": "spec-103628-60226.fits",
+      "sha256": "5f324205882a076ab8b78a4c2ed1e6bedcd042c9ba09f6a6a70065c9446fe46f",
+      "url": "https://api.sdss.org/valis/file/specLite/download?release=DR20&kwargs=fieldid=103628,mjd=60226,run2d=v6_2_1,catalogid=63050395125672911"
+    },
+    {
+      "field": 103628,
+      "mjd": 60226,
+      "product": "specFull",
+      "file": "full-103628-60226.fits",
+      "sha256": "55aeb5f12c8277de82b8a505f9e39eefd20fcea8818434c7878f81c8584ac81f",
+      "url": "https://api.sdss.org/valis/file/specFull/download?release=DR20&kwargs=fieldid=103628,mjd=60226,run2d=v6_2_1,catalogid=63050395125672911"
+    },
+    {
+      "field": 103635,
+      "mjd": 60256,
+      "product": "specLite",
+      "file": "spec-103635-60256.fits",
+      "sha256": "2e593441b5fb8aacc81482f78f18cf5ee73ab7b2441085d5518909c2c84a648e",
+      "url": "https://api.sdss.org/valis/file/specLite/download?release=DR20&kwargs=fieldid=103635,mjd=60256,run2d=v6_2_1,catalogid=63050395125672911"
+    },
+    {
+      "field": 103635,
+      "mjd": 60256,
+      "product": "specFull",
+      "file": "full-103635-60256.fits",
+      "sha256": "6d254257f7ca990f7f8405106d557e8e3306e3975bbf5d3f2d38a39ff8a0e884",
+      "url": "https://api.sdss.org/valis/file/specFull/download?release=DR20&kwargs=fieldid=103635,mjd=60256,run2d=v6_2_1,catalogid=63050395125672911"
+    },
+    {
+      "field": 103635,
+      "mjd": 60263,
+      "product": "specLite",
+      "file": "spec-103635-60263.fits",
+      "sha256": "eaafc524ee0e9274218fd43a59a37c55d6b44df7cec493252296d42ca38ed7d4",
+      "url": "https://api.sdss.org/valis/file/specLite/download?release=DR20&kwargs=fieldid=103635,mjd=60263,run2d=v6_2_1,catalogid=63050395125672911"
+    },
+    {
+      "field": 103635,
+      "mjd": 60263,
+      "product": "specFull",
+      "file": "full-103635-60263.fits",
+      "sha256": "523010e048cffb47e33b3f86b8e218af9fd0cecbdb32bb8c35c7c37132143607",
+      "url": "https://api.sdss.org/valis/file/specFull/download?release=DR20&kwargs=fieldid=103635,mjd=60263,run2d=v6_2_1,catalogid=63050395125672911"
+    },
+    {
+      "field": 103635,
+      "mjd": 60265,
+      "product": "specLite",
+      "file": "spec-103635-60265.fits",
+      "sha256": "ac55946ebd617db5ce8ba87358556d33c988309016814e9189144b644bef17b2",
+      "url": "https://api.sdss.org/valis/file/specLite/download?release=DR20&kwargs=fieldid=103635,mjd=60265,run2d=v6_2_1,catalogid=63050395125672911"
+    },
+    {
+      "field": 103635,
+      "mjd": 60265,
+      "product": "specFull",
+      "file": "full-103635-60265.fits",
+      "sha256": "b6ea74c9322feb438544419c51858e2a50a413b91b0e40ef7db689ef28893e02",
+      "url": "https://api.sdss.org/valis/file/specFull/download?release=DR20&kwargs=fieldid=103635,mjd=60265,run2d=v6_2_1,catalogid=63050395125672911"
+    },
+    {
+      "field": 103635,
+      "mjd": 60263,
+      "product": "specLite_epoch",
+      "file": "epoch-103635-60263.fits",
+      "sha256": "b9b1d33516f7d87e9a1ccf4d3b575cb3709db8e39c5dbb9f816b0a32194285ab",
+      "url": "https://api.sdss.org/valis/file/specLite_epoch/download?release=DR20&kwargs=fieldid=103635,mjd=60263,run2d=v6_2_1,catalogid=63050395125672911"
+    },
+    {
+      "field": 103635,
+      "mjd": 60265,
+      "product": "specLite_epoch",
+      "file": "epoch-103635-60265.fits",
+      "sha256": "f4e9d410212ea5fba0b663def4399a4b19a3660b83d47fd9be6a35d4cfce5ec2",
+      "url": "https://api.sdss.org/valis/file/specLite_epoch/download?release=DR20&kwargs=fieldid=103635,mjd=60265,run2d=v6_2_1,catalogid=63050395125672911"
+    },
+    {
+      "field": 103628,
+      "mjd": 60225,
+      "product": "specLite_epoch",
+      "file": "epoch-103628-60225.fits",
+      "sha256": "156f9b34ad1cf635a1aeb83422ecf72a97f0859080e64c38b34ead3977bfe9c3",
+      "url": "https://api.sdss.org/valis/file/specLite_epoch/download?release=DR20&kwargs=fieldid=103628,mjd=60225,run2d=v6_2_1,catalogid=63050395125672911"
+    },
+    {
+      "field": 103628,
+      "mjd": 60226,
+      "product": "specLite_epoch",
+      "file": "epoch-103628-60226.fits",
+      "sha256": "b75875d3271289ad5ce46598836371c78c74ecf3a89275fef5c89a9e1de01656",
+      "url": "https://api.sdss.org/valis/file/specLite_epoch/download?release=DR20&kwargs=fieldid=103628,mjd=60226,run2d=v6_2_1,catalogid=63050395125672911"
+    }
+  ]
+}

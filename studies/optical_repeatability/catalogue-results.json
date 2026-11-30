@@ -1,0 +1,29 @@
+{
+  "eso": {
+    "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+target_name%2Cobs_id%2Cobs_publisher_did%2Cs_ra%2Cs_dec%2Ct_min+FROM+ivoa.ObsCore+WHERE+dataproduct_type%3D%27spectrum%27+AND+em_min%3C0.0000006+AND+em_max%3E0.0000005+AND+%281%3DCONTAINS%28POINT%28%27ICRS%27%2Cs_ra%2Cs_dec%29%2CCIRCLE%28%27ICRS%27%2C67.43628526183477%2C-3.9065060610064495%2C0.00555556%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cs_ra%2Cs_dec%29%2CCIRCLE%28%27ICRS%27%2C138.4021030032363%2C44.56813161736343%2C0.00555556%29%29+OR+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cs_ra%2Cs_dec%29%2CCIRCLE%28%27ICRS%27%2C202.50370269901552%2C64.58981634418592%2C0.00555556%29%29%29+ORDER+BY+t_min%2Cobs_publisher_did",
+    "rows": [],
+    "header": "target_name,obs_id,obs_publisher_did,s_ra,s_dec,t_min"
+  },
+  "dr17": {
+    "url": "https://skyserver.sdss.org/dr17/SkyServerWS/SearchTools/SqlSearch?cmd=select+s.plate%2Cs.mjd%2Cs.fiberID%2Cs.run2d%2Cs.ra%2Cs.dec+from+SpecObjAll+s+where+%28s.ra+between+67.433+and+67.440+and+s.dec+between+-3.910+and+-3.903%29+or+%28s.ra+between+138.398+and+138.406+and+s.dec+between+44.565+and+44.571%29+or+%28s.ra+between+202.500+and+202.509+and+s.dec+between+64.587+and+64.593%29&format=csv",
+    "rows": [
+      {
+        "plate": "603",
+        "mjd": "52056",
+        "fiberID": "510",
+        "run2d": "26",
+        "ra": "202.50472",
+        "dec": "64.589928"
+      },
+      {
+        "plate": "6822",
+        "mjd": "56711",
+        "fiberID": "760",
+        "run2d": "v5_13_2",
+        "ra": "202.50482",
+        "dec": "64.589982"
+      }
+    ],
+    "header": "plate,mjd,fiberID,run2d,ra,dec"
+  }
+}

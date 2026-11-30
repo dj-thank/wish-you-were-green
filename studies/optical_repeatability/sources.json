@@ -1,0 +1,630 @@
+{
+  "query": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+target_name%2Cobs_id%2Cobs_publisher_did%2Ct_min%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27XSHOOTER%27+AND+proposal_id+IN+%28%27115.28GM.001%27%2C%27115.28GM.002%27%29+AND+target_name+IN+%28%27WDJ025527.70%2B023714.08%27%2C%27WDJ034301.05-011401.58%27%2C%27WDJ085035.17%2B320804.29%27%2C%27WDJ092256.07%2B010310.15%27%2C%27WDJ133305.34%2B325400.11%27%2C%27WDJ133658.08-033733.08%27%2C%27WDJ135217.76%2B032323.92%27%2C%27WDJ220022.42-061430.97%27%2C%27WDJ221414.67%2B092325.32%27%29+AND+em_min%3C0.0000006+ORDER+BY+target_name%2Ct_min%2Cobs_publisher_did",
+  "sources": {
+    "WDJ025527.70+023714.08": {
+      "uvb": {
+        "file": "ADP.2025-09-22T17:20:21.027.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-09-22T17:20:21.027",
+        "obs_id": "4565755",
+        "t_min": "60934.26104792",
+        "sha256": "1a87d67516664013a002e5f0308ae585bf4eccee8446a62b4a23249839e0527a"
+      },
+      "vis": {
+        "file": "ADP.2025-09-22T17:20:21.031.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-09-22T17:20:21.031",
+        "obs_id": "4565755",
+        "t_min": "60934.26110834",
+        "sha256": "c7fad33f6eb0004c838350903ac65cf278b403ebb297ce27e5cd87a23d9db7e2"
+      },
+      "desi": {
+        "file": "WDJ025527.70+023714.08.tar.gz",
+        "url": "https://cygnus.astro.warwick.ac.uk/phsdaj/WhiteDwarfs/J0255/WDJ025527.70+023714.08/WDJ025527.70+023714.08_DESI_DR1_spectra.tar.gz",
+        "example": {
+          "EXPOSURE": "103141",
+          "FIBER": "3562",
+          "NIGHT": "20211005",
+          "TARGETID": "39627845860855205"
+        },
+        "warwick_exposure_count": 2,
+        "sha256": "1ef0375c25033cbb6f9356c6683d0468c06724e3fac6f78db6255e16186622c9"
+      }
+    },
+    "WDJ034301.05-011401.58": {
+      "uvb": {
+        "file": "ADP.2025-10-23T16:45:03.561.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-10-23T16:45:03.561",
+        "obs_id": "4565779",
+        "t_min": "60935.2496628",
+        "sha256": "514cc883c8dc0a55bde1ae93f5815ed4f605ecc094ba5cc01363b88bcdbd1fbc"
+      },
+      "vis": {
+        "file": "ADP.2025-10-23T16:45:03.565.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-10-23T16:45:03.565",
+        "obs_id": "4565779",
+        "t_min": "60935.24972287",
+        "sha256": "91033ec541bec414aaf294632d60912269d006476d68758fa0313684cf1de349"
+      },
+      "desi": {
+        "file": "WDJ034301.05-011401.58.tar.gz",
+        "url": "https://cygnus.astro.warwick.ac.uk/phsdaj/WhiteDwarfs/J0343/WDJ034301.05-011401.58/WDJ034301.05-011401.58_DESI_DR1_spectra.tar.gz",
+        "example": {
+          "EXPOSURE": "108762",
+          "FIBER": "429",
+          "NIGHT": "20211114",
+          "TARGETID": "39627755465212040"
+        },
+        "warwick_exposure_count": 1,
+        "sha256": "1f35cef7855e6d43ed5b1171ea26ce6fc526bc749c8a5870aad5d16005bd272e"
+      }
+    },
+    "WDJ085035.17+320804.29": {
+      "uvb": {
+        "file": "ADP.2025-04-30T10:44:39.393.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:44:39.393",
+        "obs_id": "4264276",
+        "t_min": "60788.00841696",
+        "sha256": "1077f04b06bcae3fc5d2a201a003aef5e429fb1b70b2c80e28d873580579ef92"
+      },
+      "vis": {
+        "file": "ADP.2025-04-30T10:44:39.397.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:44:39.397",
+        "obs_id": "4264276",
+        "t_min": "60788.00847681",
+        "sha256": "ff1b8025cf34d8b8ba1856c94021537e41fb440aea711186f5fa9f033eba105b"
+      },
+      "desi": {
+        "file": "WDJ085035.17+320804.29.tar.gz",
+        "url": "https://cygnus.astro.warwick.ac.uk/phsdaj/WhiteDwarfs/J0850/WDJ085035.17+320804.29/WDJ085035.17+320804.29_DESI_DR1_spectra.tar.gz",
+        "example": {
+          "EXPOSURE": "75107",
+          "FIBER": "4495",
+          "NIGHT": "20210208",
+          "TARGETID": "39628526680280081"
+        },
+        "warwick_exposure_count": 8,
+        "sha256": "8f75abe42b6459f257deecea6cf4683fe155e3c65934d6214cd4b46f4cab8661"
+      }
+    },
+    "WDJ092256.07+010310.15": {
+      "uvb": {
+        "file": "ADP.2025-04-30T10:46:37.754.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:46:37.754",
+        "obs_id": "4145091",
+        "t_min": "60789.04555597",
+        "sha256": "24c13d609b3f4c924d85865ba4def3ad7ff4487d8693886d66671763b342a437"
+      },
+      "vis": {
+        "file": "ADP.2025-04-30T10:46:37.758.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:46:37.758",
+        "obs_id": "4145091",
+        "t_min": "60789.04561605",
+        "sha256": "ddf32f3acc61374dd0f411119ccb3a8d845a7b7796d8b0c3e934c09c13bfd7a5"
+      },
+      "desi": {
+        "file": "WDJ092256.07+010310.15.tar.gz",
+        "url": "https://cygnus.astro.warwick.ac.uk/phsdaj/WhiteDwarfs/J0922/WDJ092256.07+010310.15/WDJ092256.07+010310.15_DESI_DR1_spectra.tar.gz",
+        "example": {
+          "EXPOSURE": "107261",
+          "FIBER": "56",
+          "NIGHT": "20211103",
+          "TARGETID": "39627811245265038"
+        },
+        "warwick_exposure_count": 2,
+        "sha256": "6bb3fd628ef4b6befb310434fa32d294027dc9a17f83bbc3fb20e7912875fe86"
+      }
+    },
+    "WDJ133305.34+325400.11": {
+      "uvb": {
+        "file": "ADP.2025-04-30T10:44:39.432.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:44:39.432",
+        "obs_id": "4264309",
+        "t_min": "60788.13564565",
+        "sha256": "4d962e7bbcffc6483b6778a67a033a22107da7df0e413ba359ccc56413a6bc20"
+      },
+      "vis": {
+        "file": "ADP.2025-04-30T10:44:39.436.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:44:39.436",
+        "obs_id": "4264309",
+        "t_min": "60788.13570572",
+        "sha256": "1f7dff94b168d5905260b2834929562aef105ade06b6452d329d9cef0c69eb21"
+      },
+      "desi": {
+        "file": "WDJ133305.34+325400.11.tar.gz",
+        "url": "https://cygnus.astro.warwick.ac.uk/phsdaj/WhiteDwarfs/J1333/WDJ133305.34+325400.11/WDJ133305.34+325400.11_DESI_DR1_spectra.tar.gz",
+        "example": {
+          "EXPOSURE": "80960",
+          "FIBER": "2139",
+          "NIGHT": "20210318",
+          "TARGETID": "39632941025854307"
+        },
+        "warwick_exposure_count": 4,
+        "sha256": "d45333194b3831347140d631f12ff8a674c97260bea87c518743d2bc09e10956"
+      }
+    },
+    "WDJ133658.08-033733.08": {
+      "uvb": {
+        "file": "ADP.2025-04-30T10:44:39.445.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:44:39.445",
+        "obs_id": "4264312",
+        "t_min": "60788.18375404",
+        "sha256": "9228b08c5bec43ecbfceb0caa8c08199fed1bc3099d4681c3b90aacea8a33424"
+      },
+      "vis": {
+        "file": "ADP.2025-04-30T10:44:39.449.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:44:39.449",
+        "obs_id": "4264312",
+        "t_min": "60788.18381412",
+        "sha256": "ee4c24a349acedfcc19e9aea074abccaf7611fe1db86c97b8d703d71955b382c"
+      },
+      "desi": {
+        "file": "WDJ133658.08-033733.08.tar.gz",
+        "url": "https://cygnus.astro.warwick.ac.uk/phsdaj/WhiteDwarfs/J1336/WDJ133658.08-033733.08/WDJ133658.08-033733.08_DESI_DR1_spectra.tar.gz",
+        "example": {
+          "EXPOSURE": "90397",
+          "FIBER": "1014",
+          "NIGHT": "20210530",
+          "TARGETID": "39627697575433449"
+        },
+        "warwick_exposure_count": 6,
+        "sha256": "f2296ef9bd43444966e217c158022559eee20c1cc9e89bc164db61455129e513"
+      }
+    },
+    "WDJ135217.76+032323.92": {
+      "uvb": {
+        "file": "ADP.2025-04-30T10:44:39.458.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:44:39.458",
+        "obs_id": "4264321",
+        "t_min": "60788.23122431",
+        "sha256": "76696bb4a407b42d534074886c9b6f806343d222d6550044c604253606fd68f7"
+      },
+      "vis": {
+        "file": "ADP.2025-04-30T10:44:39.462.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:44:39.462",
+        "obs_id": "4264321",
+        "t_min": "60788.23128462",
+        "sha256": "c35b626f3abd0c38ed429742d17dfb23368d2e650646df64dd723112d9ebee27"
+      },
+      "desi": {
+        "file": "WDJ135217.76+032323.92.tar.gz",
+        "url": "https://cygnus.astro.warwick.ac.uk/phsdaj/WhiteDwarfs/J1352/WDJ135217.76+032323.92/WDJ135217.76+032323.92_DESI_DR1_spectra.tar.gz",
+        "example": {
+          "EXPOSURE": "126069",
+          "FIBER": "2591",
+          "NIGHT": "20220313",
+          "TARGETID": "39627872763118435"
+        },
+        "warwick_exposure_count": 3,
+        "sha256": "57f445dc5707c2ae7c8c2a72dc6fcf6cf4fcc2507e6959f0c498da5a97081b0a"
+      }
+    },
+    "WDJ220022.42-061430.97": {
+      "uvb": {
+        "file": "ADP.2025-10-23T16:45:03.522.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-10-23T16:45:03.522",
+        "obs_id": "4565605",
+        "t_min": "60935.10509826",
+        "sha256": "b098769ef27121e52a6881b70d010976e048aa0a661acc5a1188cfd2cec42b29"
+      },
+      "vis": {
+        "file": "ADP.2025-10-23T16:45:03.526.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-10-23T16:45:03.526",
+        "obs_id": "4565605",
+        "t_min": "60935.10515868",
+        "sha256": "cb16b938e40a63a1182cd000b53ffd8f07fca01e52647197c08f8593997d17ff"
+      },
+      "desi": {
+        "file": "WDJ220022.42-061430.97.tar.gz",
+        "url": "https://cygnus.astro.warwick.ac.uk/phsdaj/WhiteDwarfs/J2200/WDJ220022.42-061430.97/WDJ220022.42-061430.97_DESI_DR1_spectra.tar.gz",
+        "example": {
+          "EXPOSURE": "105497",
+          "FIBER": "4284",
+          "NIGHT": "20211021",
+          "TARGETID": "39627639459152228"
+        },
+        "warwick_exposure_count": 2,
+        "sha256": "d42c45b4fbe55e5619a6b13246cbfa9d39b2fe3d83982804c28c955cfd012205"
+      }
+    },
+    "WDJ221414.67+092325.32": {
+      "uvb": {
+        "file": "ADP.2025-10-23T16:45:03.535.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-10-23T16:45:03.535",
+        "obs_id": "4565614",
+        "t_min": "60935.15651047",
+        "sha256": "133e4db586e8dabbce1a41ab237ec92764653480479edf82c1d783b39a773c09"
+      },
+      "vis": {
+        "file": "ADP.2025-10-23T16:45:03.539.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-10-23T16:45:03.539",
+        "obs_id": "4565614",
+        "t_min": "60935.15657089",
+        "sha256": "b6dd3635ad216068d4e1a682c28d69a32c9e19d15d554a1646b2a3a4adf319b4"
+      },
+      "desi": {
+        "file": "WDJ221414.67+092325.32.tar.gz",
+        "url": "https://cygnus.astro.warwick.ac.uk/phsdaj/WhiteDwarfs/J2214/WDJ221414.67+092325.32/WDJ221414.67+092325.32_DESI_DR1_spectra.tar.gz",
+        "example": {
+          "EXPOSURE": "106205",
+          "FIBER": "3786",
+          "NIGHT": "20211026",
+          "TARGETID": "39628018926226220"
+        },
+        "warwick_exposure_count": 1,
+        "sha256": "91fae03f064a674fb10fcd8117fc5f591c224e3099b9182b2456c21cb94c0b79"
+      }
+    }
+  },
+  "positive": [
+    {
+      "file": "spec-0603-52056-0510.fits",
+      "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/lite/0603/spec-0603-52056-0510.fits",
+      "sha256": "d6a41181baaaa1e25611d2d6d159f6cb718c814c2c379fc2c6990b44caef42c5"
+    },
+    {
+      "file": "spec-6822-56711-0760.fits",
+      "url": "https://data.sdss.org/sas/dr17/eboss/spectro/redux/v5_13_2/spectra/lite/6822/spec-6822-56711-0760.fits",
+      "sha256": "d370bcbd2e068a6b9b6d1aa716717f97cda0ec641efb15737a89d345a057f34b"
+    }
+  ],
+  "repeat_eso": {
+    "WDJ025527.70+023714.08": [
+      {
+        "uvb": {
+          "file": "ADP.2025-09-22T17:20:21.040.fits",
+          "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-09-22T17:20:21.040",
+          "obs_id": "4565755",
+          "t_min": "60934.27869509",
+          "sha256": "415de2a86d96153b40b31684e7a7b3c5325e28dd756ce704a1457a1876948361"
+        },
+        "vis": {
+          "file": "ADP.2025-09-22T17:20:21.044.fits",
+          "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-09-22T17:20:21.044",
+          "obs_id": "4565755",
+          "t_min": "60934.27875574",
+          "sha256": "38f808141a9a5d15ce9bbb0047902c460ad7164b7be26db0753be2c2cfc44126"
+        }
+      }
+    ],
+    "WDJ034301.05-011401.58": [
+      {
+        "uvb": {
+          "file": "ADP.2025-10-23T16:45:03.574.fits",
+          "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-10-23T16:45:03.574",
+          "obs_id": "4565779",
+          "t_min": "60935.30631965",
+          "sha256": "e406eb025aacf6f0443a3052bd9c6b25a694b6f0801d1d919a6b2f82522b0e5c"
+        },
+        "vis": {
+          "file": "ADP.2025-10-23T16:45:03.578.fits",
+          "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-10-23T16:45:03.578",
+          "obs_id": "4565779",
+          "t_min": "60935.30638019",
+          "sha256": "2256c411f7e976ee233ddd6c5f31064abfc199ed8396942b570eeba0cfceb4a3"
+        }
+      },
+      {
+        "uvb": {
+          "file": "ADP.2025-10-23T16:45:03.587.fits",
+          "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-10-23T16:45:03.587",
+          "obs_id": "4565779",
+          "t_min": "60935.3494438",
+          "sha256": "2c0b9d81c62cee07cd6dd6f82b820438e8ea4c2610afd10ba4c6e72466683897"
+        },
+        "vis": {
+          "file": "ADP.2025-10-23T16:45:03.591.fits",
+          "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-10-23T16:45:03.591",
+          "obs_id": "4565779",
+          "t_min": "60935.34950468",
+          "sha256": "0c2f729e052d486b8fd5d954cf8f2122ccbabeb9c400df51f4b348fd7bc60bed"
+        }
+      }
+    ],
+    "WDJ085035.17+320804.29": [
+      {
+        "uvb": {
+          "file": "ADP.2025-04-30T10:44:39.406.fits",
+          "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:44:39.406",
+          "obs_id": "4264276",
+          "t_min": "60788.0260251",
+          "sha256": "4586924b4c93df389ed1c4ad32cf8851f3b45340be2c31499c0016ff8f8d8708"
+        },
+        "vis": {
+          "file": "ADP.2025-04-30T10:44:39.410.fits",
+          "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:44:39.410",
+          "obs_id": "4264276",
+          "t_min": "60788.02608575",
+          "sha256": "763da7c236f87a24e6b915679822788715b7af8508137b294c4dadb7efd90252"
+        }
+      },
+      {
+        "uvb": {
+          "file": "ADP.2025-04-30T10:46:37.925.fits",
+          "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:46:37.925",
+          "obs_id": "4264276",
+          "t_min": "60788.97327189",
+          "sha256": "a079b60ec55a329cf3b8030e7e906154c7937b6c95a86b89e7efcc10578fc94d"
+        },
+        "vis": {
+          "file": "ADP.2025-04-30T10:46:37.929.fits",
+          "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:46:37.929",
+          "obs_id": "4264276",
+          "t_min": "60788.97333173",
+          "sha256": "7721dc006d72ecd762862511965dbed52cf56de4e7fb61a62960d5815aa6e465"
+        }
+      }
+    ],
+    "WDJ092256.07+010310.15": [],
+    "WDJ133305.34+325400.11": [
+      {
+        "uvb": {
+          "file": "ADP.2025-04-30T10:46:37.964.fits",
+          "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:46:37.964",
+          "obs_id": "4264309",
+          "t_min": "60789.12105073",
+          "sha256": "2d63496dadb7176c64f7608d74b3409253586e5222f9270dc730bb1b8a2bed5e"
+        },
+        "vis": {
+          "file": "ADP.2025-04-30T10:46:37.968.fits",
+          "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:46:37.968",
+          "obs_id": "4264309",
+          "t_min": "60789.12111057",
+          "sha256": "f702ca1da134de7bee285af06b4c049cf16834f43abc838b5feb618d22eb3812"
+        }
+      }
+    ],
+    "WDJ133658.08-033733.08": [
+      {
+        "uvb": {
+          "file": "ADP.2025-04-30T10:46:37.977.fits",
+          "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:46:37.977",
+          "obs_id": "4264312",
+          "t_min": "60789.16908065",
+          "sha256": "94c5c5b158c78046148f303a142a84589216c343f76867373812a05d50c8ccc6"
+        },
+        "vis": {
+          "file": "ADP.2025-04-30T10:46:37.981.fits",
+          "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:46:37.981",
+          "obs_id": "4264312",
+          "t_min": "60789.16914663",
+          "sha256": "5b24c3a8c30c18e672aacde3e8b3ecb6854411eec26c35d8c202b7606bc23c5f"
+        }
+      }
+    ],
+    "WDJ135217.76+032323.92": [
+      {
+        "uvb": {
+          "file": "ADP.2025-04-30T10:46:37.990.fits",
+          "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:46:37.990",
+          "obs_id": "4264321",
+          "t_min": "60789.21785659",
+          "sha256": "edfbcaf41d04ea38641c85a5b64d9fec1c60369386eb120a25e364f1b80715ba"
+        },
+        "vis": {
+          "file": "ADP.2025-04-30T10:46:37.994.fits",
+          "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-04-30T10:46:37.994",
+          "obs_id": "4264321",
+          "t_min": "60789.21791667",
+          "sha256": "1afd9dd54c072abd50b8c01557f49a3e1781fcf6ecf5d1eb3a8275078842cb98"
+        }
+      }
+    ],
+    "WDJ220022.42-061430.97": [],
+    "WDJ221414.67+092325.32": [
+      {
+        "uvb": {
+          "file": "ADP.2025-10-23T16:42:43.633.fits",
+          "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-10-23T16:42:43.633",
+          "obs_id": "4565614",
+          "t_min": "60936.14985221",
+          "sha256": "b0a334e5604fc47f09e74e158f986546714a363754de3266ff8b18a965094493"
+        },
+        "vis": {
+          "file": "ADP.2025-10-23T16:42:43.637.fits",
+          "url": "https://dataportal.eso.org/dataPortal/file/ADP.2025-10-23T16:42:43.637",
+          "obs_id": "4565614",
+          "t_min": "60936.14991275",
+          "sha256": "27a39ebf512ac06fb76432bd359a0d0a496a61bd68bb7e23da64ae65b96172a6"
+        }
+      }
+    ]
+  },
+  "desi_exposures": {
+    "WDJ025527.70+023714.08": [
+      {
+        "NIGHT": "20211005",
+        "EXPOSURE": "103141",
+        "FIBER": "3562",
+        "TARGETID": "39627845860855205"
+      },
+      {
+        "NIGHT": "20211207",
+        "EXPOSURE": "112802",
+        "FIBER": "2481",
+        "TARGETID": "39627845860855205"
+      }
+    ],
+    "WDJ034301.05-011401.58": [
+      {
+        "NIGHT": "20211114",
+        "EXPOSURE": "108762",
+        "FIBER": "429",
+        "TARGETID": "39627755465212040"
+      }
+    ],
+    "WDJ085035.17+320804.29": [
+      {
+        "NIGHT": "20210208",
+        "EXPOSURE": "75107",
+        "FIBER": "4495",
+        "TARGETID": "39628526680280081"
+      },
+      {
+        "NIGHT": "20210212",
+        "EXPOSURE": "75620",
+        "FIBER": "4495",
+        "TARGETID": "39628526680280081"
+      },
+      {
+        "NIGHT": "20210212",
+        "EXPOSURE": "75621",
+        "FIBER": "4495",
+        "TARGETID": "39628526680280081"
+      },
+      {
+        "NIGHT": "20210216",
+        "EXPOSURE": "76268",
+        "FIBER": "4495",
+        "TARGETID": "39628526680280081"
+      },
+      {
+        "NIGHT": "20210216",
+        "EXPOSURE": "76273",
+        "FIBER": "4495",
+        "TARGETID": "39628526680280081"
+      },
+      {
+        "NIGHT": "20210319",
+        "EXPOSURE": "81056",
+        "FIBER": "4495",
+        "TARGETID": "39628526680280081"
+      },
+      {
+        "NIGHT": "20210319",
+        "EXPOSURE": "81057",
+        "FIBER": "4495",
+        "TARGETID": "39628526680280081"
+      },
+      {
+        "NIGHT": "20210319",
+        "EXPOSURE": "81058",
+        "FIBER": "4495",
+        "TARGETID": "39628526680280081"
+      }
+    ],
+    "WDJ092256.07+010310.15": [
+      {
+        "NIGHT": "20211103",
+        "EXPOSURE": "107261",
+        "FIBER": "56",
+        "TARGETID": "39627811245265038"
+      },
+      {
+        "NIGHT": "20220125",
+        "EXPOSURE": "120189",
+        "FIBER": "2976",
+        "TARGETID": "39627811245265038"
+      }
+    ],
+    "WDJ133305.34+325400.11": [
+      {
+        "NIGHT": "20210318",
+        "EXPOSURE": "80960",
+        "FIBER": "2139",
+        "TARGETID": "39632941025854307"
+      },
+      {
+        "NIGHT": "20210404",
+        "EXPOSURE": "83432",
+        "FIBER": "2139",
+        "TARGETID": "39632941025854307"
+      },
+      {
+        "NIGHT": "20210514",
+        "EXPOSURE": "88365",
+        "FIBER": "2453",
+        "TARGETID": "39632941025854307"
+      },
+      {
+        "NIGHT": "20210514",
+        "EXPOSURE": "88366",
+        "FIBER": "2453",
+        "TARGETID": "39632941025854307"
+      }
+    ],
+    "WDJ133658.08-033733.08": [
+      {
+        "NIGHT": "20210530",
+        "EXPOSURE": "90397",
+        "FIBER": "1014",
+        "TARGETID": "39627697575433449"
+      },
+      {
+        "NIGHT": "20210530",
+        "EXPOSURE": "90398",
+        "FIBER": "1014",
+        "TARGETID": "39627697575433449"
+      },
+      {
+        "NIGHT": "20210531",
+        "EXPOSURE": "90506",
+        "FIBER": "1014",
+        "TARGETID": "39627697575433449"
+      },
+      {
+        "NIGHT": "20210603",
+        "EXPOSURE": "91061",
+        "FIBER": "1014",
+        "TARGETID": "39627697575433449"
+      },
+      {
+        "NIGHT": "20210603",
+        "EXPOSURE": "91062",
+        "FIBER": "1014",
+        "TARGETID": "39627697575433449"
+      },
+      {
+        "NIGHT": "20210603",
+        "EXPOSURE": "91063",
+        "FIBER": "1014",
+        "TARGETID": "39627697575433449"
+      }
+    ],
+    "WDJ135217.76+032323.92": [
+      {
+        "NIGHT": "20220313",
+        "EXPOSURE": "126069",
+        "FIBER": "2591",
+        "TARGETID": "39627872763118435"
+      },
+      {
+        "NIGHT": "20220523",
+        "EXPOSURE": "136450",
+        "FIBER": "2488",
+        "TARGETID": "39627872763118435"
+      },
+      {
+        "NIGHT": "20220523",
+        "EXPOSURE": "136451",
+        "FIBER": "2488",
+        "TARGETID": "39627872763118435"
+      }
+    ],
+    "WDJ220022.42-061430.97": [
+      {
+        "NIGHT": "20211021",
+        "EXPOSURE": "105497",
+        "FIBER": "4284",
+        "TARGETID": "39627639459152228"
+      },
+      {
+        "NIGHT": "20211021",
+        "EXPOSURE": "105498",
+        "FIBER": "4284",
+        "TARGETID": "39627639459152228"
+      }
+    ],
+    "WDJ221414.67+092325.32": [
+      {
+        "NIGHT": "20211026",
+        "EXPOSURE": "106205",
+        "FIBER": "3786",
+        "TARGETID": "39628018926226220"
+      }
+    ]
+  },
+  "query_sha256": "d347e4a9aabc0791fbceec7122d9d8e4590a05bb4a43817c56777260676563b2",
+  "warwick_table": {
+    "url": "https://cygnus.astro.warwick.ac.uk/phsdaj/WhiteDwarfs/Tables/DESI_DR1_exposures_1.0.csv.gz",
+    "sha256": "ff17d529c98498568899ff37665f3c7962b25fedfa052fa2772d938a0a6e98ca"
+  }
+}

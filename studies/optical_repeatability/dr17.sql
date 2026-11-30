@@ -1,0 +1,1 @@
+select s.plate,s.mjd,s.fiberID,s.run2d,s.ra,s.dec from SpecObjAll s where (s.ra between 67.433 and 67.440 and s.dec between -3.910 and -3.903) or (s.ra between 138.398 and 138.406 and s.dec between 44.565 and 44.571) or (s.ra between 202.500 and 202.509 and s.dec between 64.587 and 64.593)
